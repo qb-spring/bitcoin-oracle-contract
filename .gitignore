@@ -1,0 +1,14 @@
+# Compiler files
+cache/
+out/
+
+# Ignores development broadcast logs
+/broadcast
+
+# Dotenv file
+.env
+
+btc_headers.txt
+btc_testnet_headers.txt
+
+lcov.info
